@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local datasets and trained model artifacts
+# Add only datasets whose redistribution rights have been confirmed.
+data/*.xlsx
+data/*.xls
+artifacts/
+*.joblib
+*.pkl
+*.pickle
+
+# Test/build outputs
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
